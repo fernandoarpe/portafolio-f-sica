@@ -116,14 +116,7 @@
 
                 <!-- Botones de Acción Rápida -->
                 <div class="flex items-center gap-2 sm:gap-3">
-                    <button onclick="openConfigModal()" title="Configurar enlaces de tus 4 PDFs" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-amber-400 border border-amber-500/30 text-xs font-semibold transition-all shadow-sm">
-                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path>
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
-                        </svg>
-                        <span class="hidden sm:inline">Configurar PDFs</span>
-                    
-                </div>
+</div>
             </div>
         </div>
 
@@ -454,11 +447,6 @@
                             Acceso directo a los cuatro documentos fundamentales desarrollados durante la asignatura de Metodología de la Enseñanza en Física.
                         </p>
                     </div>
-
-                    <button onclick="openConfigModal()" class="self-start md:self-auto inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-navy-950 font-bold text-xs sm:text-sm transition-all shadow-md">
-                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"></path></svg>
-                        Vincular mis enlaces Drive / PDF
-                    </button>
                 </div>
 
                 <!-- Grid de los 4 Trabajos Obligatorios -->
@@ -943,9 +931,6 @@
 
             <!-- Pie Modal -->
             <div class="px-6 py-4 bg-slate-50 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3">
-                <button onclick="closePdfModal(); openConfigModal();" class="text-xs font-semibold text-amber-700 hover:text-amber-800 underline">
-                    ¿Aún no vinculas este PDF? Pegar enlace aquí
-                </button>
                 <div class="flex items-center gap-3">
                     <a id="modal-pdf-external" href="#" target="_blank" rel="noopener noreferrer" class="hidden inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-sky-600 hover:bg-sky-500 text-white font-semibold text-xs sm:text-sm transition-colors">
                         Abrir en pestaña nueva / Descargar
@@ -959,72 +944,20 @@
         </div>
     </div>
 
-    <!-- =====================================================================
-         MODAL 2: CONFIGURADOR DE ENLACES PDF Y EXPORTACIÓN HTML
-         ===================================================================== -->
-    <div id="config-modal" class="fixed inset-0 z-50 items-center justify-center bg-navy-950/80 backdrop-blur-sm p-4 flex">
-        <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[90vh] flex flex-col shadow-2xl overflow-hidden border border-slate-200 fade-in">
-            <div class="flex items-center justify-between px-6 py-4 bg-navy-900 text-white">
-                
-                <button onclick="closeConfigModal()" class="p-1.5 rounded-xl text-slate-300 hover:text-white hover:bg-slate-800">
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
-                </button>
-            </div>
 
-            <div class="p-6 overflow-y-auto space-y-4 text-sm">
-                <div class="bg-sky-50 border border-sky-200 rounded-xl p-3.5 text-xs text-sky-900 leading-relaxed">
-                    <strong>Tip para Google Drive:</strong> Sube tus PDFs y tu foto a Drive, haz clic en <em>Compartir → Cualquier persona con el enlace (Lector)</em>, copia el enlace y pégalo abajo. El portafolio lo adaptará automáticamente para vista previa integrada.
-                </div>
-
-                <div>
-                    <label class="block font-bold text-slate-700 text-xs mb-1">Foto de Perfil (nombre de archivo local o enlace de imagen/Drive)</label>
-                    <input id="input-url-photo" type="text" placeholder="perfil.jpg o https://drive.google.com/file/d/.../view" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-sky-500 focus:border-sky-500 outline-none text-xs">
-                </div>
-
-                <div>
-                    <label class="block font-bold text-slate-700 text-xs mb-1">1. Enlace a Perfil Docente (PDF)</label>
-                    <input id="input-url-perfil" type="url" placeholder="https://drive.google.com/file/d/.../view" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-sky-500 focus:border-sky-500 outline-none text-xs">
-                </div>
-
-                <div>
-                    <label class="block font-bold text-slate-700 text-xs mb-1">2. Enlace a Flipped Learning (PDF)</label>
-                    <input id="input-url-flipped" type="url" placeholder="https://drive.google.com/file/d/.../view" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-sky-500 focus:border-sky-500 outline-none text-xs">
-                </div>
-
-                <div>
-                    <label class="block font-bold text-slate-700 text-xs mb-1">3. Enlace a Metodología ABC (PDF)</label>
-                    <input id="input-url-abc" type="url" placeholder="https://drive.google.com/file/d/.../view" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-sky-500 focus:border-sky-500 outline-none text-xs">
-                </div>
-
-                <div>
-                    <label class="block font-bold text-slate-700 text-xs mb-1">4. Enlace a Proyecto Final (PDF)</label>
-                    <input id="input-url-link" type="url" placeholder="https://drive.google.com/file/d/.../view" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-sky-500 focus:border-sky-500 outline-none text-xs">
-                </div>
-
-                <div id="config-feedback" class="text-xs font-semibold text-emerald-700 bg-emerald-50 border border-emerald-200 rounded-xl p-3">¡Cambios guardados correctamente! La foto y los enlaces de tus PDFs ya están actualizados.</div>
-            </div>
-
-            <div class="px-6 py-4 bg-slate-50 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3">
-                <button onclick="exportConfiguredHtml()" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-navy-950 font-bold text-xs transition-colors shadow-sm">
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
-                    Descargar index.html listo para Netlify
-                </button>
-                <div class="flex items-center gap-2">
-                    <button onclick="savePdfLinks()" class="px-5 py-2.5 rounded-xl bg-navy-900 hover:bg-sky-600 text-white font-bold text-xs transition-colors">
-                        Guardar Cambios
-                    </button>
-                </div>
-            </div>
-        </div>
-    </div>
 
     <!-- =====================================================================
          JAVASCRIPT VANILLA PARA INTERACTIVIDAD Y GESTIÓN DE DOCUMENTOS
          ===================================================================== -->
     <script id="portfolio-script">
-        // Estado inicial de la foto y los 4 documentos PDF (puedes pegar tus URLs reales aquí o mediante el botón "Configurar PDFs")
-
-};
+        // Estado inicial de la foto y los 4 documentos PDF
+        const DEFAULT_PDF_LINKS = {
+            photo: "https://drive.google.com/thumbnail?id=1opo6AGCL4CgGhosrNPIY0fzXKIQXfTjw&sz=w800",
+            perfil: "",
+            flipped: "",
+            abc: "",
+            link: ""
+        };
 
         // Metadatos descriptivos reales extraídos de cada uno de los 4 PDFs entregados
         const PDF_METADATA = {
@@ -1169,12 +1102,6 @@
                             <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">Contenido Principal del Documento:</h4>
                             <ul class="space-y-2">${itemsHtml}</ul>
                         </div>
-                        <div class="mt-4 p-4 rounded-xl bg-amber-50 border border-amber-200 text-xs text-amber-900 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-                            <span><strong>Nota para Fernando:</strong> Aún no has vinculado el enlace de este PDF. Haz clic en el botón para pegar tu enlace de Google Drive.</span>
-                            <button onclick="closePdfModal(); openConfigModal();" class="shrink-0 px-3.5 py-2 rounded-lg bg-amber-500 hover:bg-amber-400 text-navy-950 font-bold transition-colors">
-                                Vincular PDF ahora
-                            </button>
-                        </div>
                     </div>
                 `;
             }
@@ -1187,65 +1114,6 @@
             const modal = document.getElementById('pdf-modal');
             modal.classList.add('hidden');
             modal.classList.remove('flex');
-        }
-
-        // Abrir y cerrar modal de configuración
-        function openConfigModal() {
-            document.getElementById('input-url-photo').value = pdfLinks.photo || "perfil.jpg";
-            document.getElementById('input-url-perfil').value = pdfLinks.perfil || "";
-            document.getElementById('input-url-flipped').value = pdfLinks.flipped || "";
-            document.getElementById('input-url-abc').value = pdfLinks.abc || "";
-            document.getElementById('input-url-link').value = pdfLinks.link || "";
-            document.getElementById('config-feedback').classList.add('hidden');
-
-            const modal = document.getElementById('config-modal');
-            modal.classList.remove('hidden');
-            modal.classList.add('flex');
-        }
-
-        function closeConfigModal() {
-            const modal = document.getElementById('config-modal');
-            modal.classList.add('hidden');
-            modal.classList.remove('flex');
-        }
-
-        function savePdfLinks() {
-            pdfLinks.photo = document.getElementById('input-url-photo').value.trim() || "perfil.jpg";
-            pdfLinks.perfil = document.getElementById('input-url-perfil').value.trim();
-            pdfLinks.flipped = document.getElementById('input-url-flipped').value.trim();
-            pdfLinks.abc = document.getElementById('input-url-abc').value.trim();
-            pdfLinks.link = document.getElementById('input-url-link').value.trim();
-
-            try {
-                localStorage.setItem('fer_arpe_pdf_links', JSON.stringify(pdfLinks));
-            } catch (e) {
-                console.warn(e);
-            }
-
-            updateProfilePhoto();
-            updatePdfBadges();
-
-            const fb = document.getElementById('config-feedback');
-            fb.textContent = "¡Cambios guardados correctamente! La foto y los enlaces de tus PDFs ya están actualizados.";
-            fb.classList.remove('hidden');
-        }
-
-        // Exportar el archivo HTML completo con los enlaces ya incrustados
-        function exportConfiguredHtml() {
-            savePdfLinks();
-            let htmlContent = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
-            const replacement = `const DEFAULT_PDF_LINKS = ${JSON.stringify(pdfLinks, null, 12)};`;
-            htmlContent = htmlContent.replace(/const DEFAULT_PDF_LINKS = \{[\s\S]*?\};/, replacement);
-
-            const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
-            const url = URL.createObjectURL(blob);
-            const a = document.createElement('a');
-            a.href = url;
-            a.download = 'index.html';
-            document.body.appendChild(a);
-            a.click();
-            document.body.removeChild(a);
-            URL.revokeObjectURL(url);
         }
 
         // Filtro de Metodologías Activas (Pestañas)
@@ -1307,9 +1175,7 @@
         // Menú móvil toggle
         const mobileMenuBtn = document.getElementById('mobile-menu-btn');
         const mobileMenu = document.getElementById('mobile-menu');
-        mobileMenuBtn.addEventListener('click', () => {
-            mobileMenu.classList.toggle('hidden');
-        });
+        if (mobileMenuBtn && mobileMenu) { mobileMenuBtn.addEventListener('click', () => { mobileMenu.classList.toggle('hidden'); }); }
 
         document.querySelectorAll('.mobile-nav-link').forEach(link => {
             link.addEventListener('click', () => {
@@ -1342,7 +1208,6 @@
         document.addEventListener('keydown', (e) => {
             if (e.key === 'Escape') {
                 closePdfModal();
-                closeConfigModal();
             }
         });
 

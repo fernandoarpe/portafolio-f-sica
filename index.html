@@ -1,0 +1,1371 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio Educativo | Fernando Domingo Arpe Sanchez - Física UNMSM</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter y Merriweather para estilo académico -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;family=Merriweather:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Merriweather', 'serif'],
+                    },
+                    colors: {
+                        navy: {
+                            950: '#050d1a',
+                            900: '#0a192f',
+                            800: '#112240',
+                            700: '#1d3557',
+                        },
+                        accent: {
+                            cyan: '#0ea5e9',
+                            gold: '#d97706',
+                            goldLight: '#f59e0b',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Estilos personalizados complementarios */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc;
+            color: #1e293b;
+        }
+        .font-academic {
+            font-family: 'Merriweather', serif;
+        }
+        .glass-nav {
+            background: rgba(10, 25, 47, 0.94);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .hero-pattern {
+            background-color: #0a192f;
+            background-image: 
+                radial-gradient(at 85% 15%, rgba(14, 165, 233, 0.16) 0px, transparent 50%),
+                radial-gradient(at 15% 85%, rgba(217, 119, 6, 0.12) 0px, transparent 50%);
+        }
+        .card-hover {
+            transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 25px -5px rgba(10, 25, 47, 0.08), 0 8px 10px -6px rgba(10, 25, 47, 0.04);
+        }
+        .nav-link.active {
+            color: #38bdf8;
+            position: relative;
+        }
+        .nav-link.active::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background-color: #38bdf8;
+            border-radius: 9999px;
+        }
+        /* Animación suave para pestañas */
+        .fade-in {
+            animation: fadeIn 0.35s ease-out forwards;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(6px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:Inter, sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0px}.inset-x-0{left:0px;right:0px}.bottom-0{bottom:0px}.right-0{right:0px}.top-0{top:0px}.z-10{z-index:10}.z-40{z-index:40}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:0.25rem}.mb-10{margin-bottom:2.5rem}.mb-12{margin-bottom:3rem}.mb-14{margin-bottom:3.5rem}.mb-16{margin-bottom:4rem}.mb-2{margin-bottom:0.5rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1rem}.mb-5{margin-bottom:1.25rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.mt-0\.5{margin-top:0.125rem}.mt-1{margin-top:0.25rem}.mt-1\.5{margin-top:0.375rem}.mt-2{margin-top:0.5rem}.mt-3{margin-top:0.75rem}.mt-5{margin-top:1.25rem}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-1\.5{height:0.375rem}.h-10{height:2.5rem}.h-12{height:3rem}.h-16{height:4rem}.h-2{height:0.5rem}.h-2\.5{height:0.625rem}.h-24{height:6rem}.h-3\.5{height:0.875rem}.h-4{height:1rem}.h-6{height:1.5rem}.h-8{height:2rem}.h-9{height:2.25rem}.h-full{height:100%}.max-h-\[90vh\]{max-height:90vh}.w-10{width:2.5rem}.w-12{width:3rem}.w-2{width:0.5rem}.w-2\.5{width:0.625rem}.w-24{width:6rem}.w-3\.5{width:0.875rem}.w-4{width:1rem}.w-6{width:1.5rem}.w-8{width:2rem}.w-9{width:2.25rem}.w-full{width:100%}.max-w-2xl{max-width:42rem}.max-w-3xl{max-width:48rem}.max-w-4xl{max-width:56rem}.max-w-7xl{max-width:80rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}@keyframes pulse{50%{opacity:.5}}.animate-pulse{animation:pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite}.select-none{-webkit-user-select:none;user-select:none}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-10{gap:2.5rem}.gap-2{gap:0.5rem}.gap-3{gap:0.75rem}.gap-3\.5{gap:0.875rem}.gap-4{gap:1rem}.gap-5{gap:1.25rem}.gap-6{gap:1.5rem}.gap-8{gap:2rem}.gap-x-4{column-gap:1rem}.gap-y-1{row-gap:0.25rem}.space-x-7 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(1.75rem * var(--tw-space-x-reverse));margin-left:calc(1.75rem * calc(1 - var(--tw-space-x-reverse)))}.space-y-1 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.25rem * var(--tw-space-y-reverse))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-2\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.625rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.625rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.self-start{align-self:flex-start}.overflow-hidden{overflow:hidden}.overflow-y-auto{overflow-y:auto}.scroll-smooth{scroll-behavior:smooth}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-md{border-radius:0.375rem}.rounded-xl{border-radius:0.75rem}.rounded-r-xl{border-top-right-radius:0.75rem;border-bottom-right-radius:0.75rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-l-4{border-left-width:4px}.border-t{border-top-width:1px}.border-amber-200{--tw-border-opacity:1;border-color:rgb(253 230 138 / var(--tw-border-opacity, 1))}.border-amber-500\/20{border-color:rgb(245 158 11 / 0.2)}.border-amber-500\/30{border-color:rgb(245 158 11 / 0.3)}.border-emerald-200{--tw-border-opacity:1;border-color:rgb(167 243 208 / var(--tw-border-opacity, 1))}.border-rose-500\/20{border-color:rgb(244 63 94 / 0.2)}.border-rose-500\/30{border-color:rgb(244 63 94 / 0.3)}.border-sky-200{--tw-border-opacity:1;border-color:rgb(186 230 253 / var(--tw-border-opacity, 1))}.border-sky-400\/30{border-color:rgb(56 189 248 / 0.3)}.border-sky-500{--tw-border-opacity:1;border-color:rgb(14 165 233 / var(--tw-border-opacity, 1))}.border-sky-500\/40{border-color:rgb(14 165 233 / 0.4)}.border-slate-100{--tw-border-opacity:1;border-color:rgb(241 245 249 / var(--tw-border-opacity, 1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240 / var(--tw-border-opacity, 1))}.border-slate-200\/70{border-color:rgb(226 232 240 / 0.7)}.border-slate-200\/80{border-color:rgb(226 232 240 / 0.8)}.border-slate-200\/90{border-color:rgb(226 232 240 / 0.9)}.border-slate-300{--tw-border-opacity:1;border-color:rgb(203 213 225 / var(--tw-border-opacity, 1))}.border-slate-700{--tw-border-opacity:1;border-color:rgb(51 65 85 / var(--tw-border-opacity, 1))}.border-slate-700\/70{border-color:rgb(51 65 85 / 0.7)}.border-slate-700\/80{border-color:rgb(51 65 85 / 0.8)}.border-slate-800{--tw-border-opacity:1;border-color:rgb(30 41 59 / var(--tw-border-opacity, 1))}.border-slate-800\/80{border-color:rgb(30 41 59 / 0.8)}.border-emerald-500\/30{border-color:rgb(16 185 129 / 0.3)}.bg-amber-100{--tw-bg-opacity:1;background-color:rgb(254 243 199 / var(--tw-bg-opacity, 1))}.bg-amber-100\/80{background-color:rgb(254 243 199 / 0.8)}.bg-amber-400{--tw-bg-opacity:1;background-color:rgb(251 191 36 / var(--tw-bg-opacity, 1))}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235 / var(--tw-bg-opacity, 1))}.bg-amber-500{--tw-bg-opacity:1;background-color:rgb(245 158 11 / var(--tw-bg-opacity, 1))}.bg-amber-500\/10{background-color:rgb(245 158 11 / 0.1)}.bg-amber-500\/15{background-color:rgb(245 158 11 / 0.15)}.bg-amber-600{--tw-bg-opacity:1;background-color:rgb(217 119 6 / var(--tw-bg-opacity, 1))}.bg-emerald-100{--tw-bg-opacity:1;background-color:rgb(209 250 229 / var(--tw-bg-opacity, 1))}.bg-emerald-100\/80{background-color:rgb(209 250 229 / 0.8)}.bg-emerald-50{--tw-bg-opacity:1;background-color:rgb(236 253 245 / var(--tw-bg-opacity, 1))}.bg-emerald-500\/15{background-color:rgb(16 185 129 / 0.15)}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105 / var(--tw-bg-opacity, 1))}.bg-indigo-100{--tw-bg-opacity:1;background-color:rgb(224 231 255 / var(--tw-bg-opacity, 1))}.bg-indigo-600{--tw-bg-opacity:1;background-color:rgb(79 70 229 / var(--tw-bg-opacity, 1))}.bg-navy-800\/90{background-color:rgb(17 34 64 / 0.9)}.bg-navy-900{--tw-bg-opacity:1;background-color:rgb(10 25 47 / var(--tw-bg-opacity, 1))}.bg-navy-950{--tw-bg-opacity:1;background-color:rgb(5 13 26 / var(--tw-bg-opacity, 1))}.bg-navy-950\/80{background-color:rgb(5 13 26 / 0.8)}.bg-rose-500\/15{background-color:rgb(244 63 94 / 0.15)}.bg-rose-500\/20{background-color:rgb(244 63 94 / 0.2)}.bg-sky-100{--tw-bg-opacity:1;background-color:rgb(224 242 254 / var(--tw-bg-opacity, 1))}.bg-sky-100\/70{background-color:rgb(224 242 254 / 0.7)}.bg-sky-100\/80{background-color:rgb(224 242 254 / 0.8)}.bg-sky-400{--tw-bg-opacity:1;background-color:rgb(56 189 248 / var(--tw-bg-opacity, 1))}.bg-sky-50{--tw-bg-opacity:1;background-color:rgb(240 249 255 / var(--tw-bg-opacity, 1))}.bg-sky-500{--tw-bg-opacity:1;background-color:rgb(14 165 233 / var(--tw-bg-opacity, 1))}.bg-sky-500\/15{background-color:rgb(14 165 233 / 0.15)}.bg-sky-500\/20{background-color:rgb(14 165 233 / 0.2)}.bg-sky-600{--tw-bg-opacity:1;background-color:rgb(2 132 199 / var(--tw-bg-opacity, 1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.bg-slate-200{--tw-bg-opacity:1;background-color:rgb(226 232 240 / var(--tw-bg-opacity, 1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.bg-slate-700{--tw-bg-opacity:1;background-color:rgb(51 65 85 / var(--tw-bg-opacity, 1))}.bg-slate-800{--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.bg-slate-800\/90{background-color:rgb(30 41 59 / 0.9)}.bg-slate-900\/40{background-color:rgb(15 23 42 / 0.4)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-emerald-500\/20{background-color:rgb(16 185 129 / 0.2)}.bg-gradient-to-br{background-image:linear-gradient(to bottom right, var(--tw-gradient-stops))}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.bg-gradient-to-tr{background-image:linear-gradient(to top right, var(--tw-gradient-stops))}.from-amber-500{--tw-gradient-from:#f59e0b var(--tw-gradient-from-position);--tw-gradient-to:rgb(245 158 11 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-emerald-500{--tw-gradient-from:#10b981 var(--tw-gradient-from-position);--tw-gradient-to:rgb(16 185 129 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-sky-500{--tw-gradient-from:#0ea5e9 var(--tw-gradient-from-position);--tw-gradient-to:rgb(14 165 233 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.via-blue-600{--tw-gradient-to:rgb(37 99 235 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #2563eb var(--tw-gradient-via-position), var(--tw-gradient-to)}.to-blue-600{--tw-gradient-to:#2563eb var(--tw-gradient-to-position)}.to-blue-700{--tw-gradient-to:#1d4ed8 var(--tw-gradient-to-position)}.to-indigo-700{--tw-gradient-to:#4338ca var(--tw-gradient-to-position)}.to-orange-600{--tw-gradient-to:#ea580c var(--tw-gradient-to-position)}.to-teal-600{--tw-gradient-to:#0d9488 var(--tw-gradient-to-position)}.object-cover{object-fit:cover}.object-top{object-position:top}.p-0\.5{padding:0.125rem}.p-1\.5{padding:0.375rem}.p-2{padding:0.5rem}.p-3{padding:0.75rem}.p-3\.5{padding:0.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.p-7{padding:1.75rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-16{padding-top:4rem;padding-bottom:4rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-3\.5{padding-top:0.875rem;padding-bottom:0.875rem}.py-4{padding-top:1rem;padding-bottom:1rem}.pb-10{padding-bottom:2.5rem}.pb-20{padding-bottom:5rem}.pb-3{padding-bottom:0.75rem}.pb-4{padding-bottom:1rem}.pb-8{padding-bottom:2rem}.pl-4{padding-left:1rem}.pt-12{padding-top:3rem}.pt-2{padding-top:0.5rem}.pt-4{padding-top:1rem}.pt-6{padding-top:1.5rem}.text-left{text-align:left}.text-center{text-align:center}.font-mono{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-relaxed{line-height:1.625}.leading-tight{line-height:1.25}.tracking-tight{letter-spacing:-0.025em}.tracking-wide{letter-spacing:0.025em}.tracking-wider{letter-spacing:0.05em}.tracking-widest{letter-spacing:0.1em}.text-amber-300{--tw-text-opacity:1;color:rgb(252 211 77 / var(--tw-text-opacity, 1))}.text-amber-400{--tw-text-opacity:1;color:rgb(251 191 36 / var(--tw-text-opacity, 1))}.text-amber-400\/90{color:rgb(251 191 36 / 0.9)}.text-amber-600{--tw-text-opacity:1;color:rgb(217 119 6 / var(--tw-text-opacity, 1))}.text-amber-700{--tw-text-opacity:1;color:rgb(180 83 9 / var(--tw-text-opacity, 1))}.text-amber-800{--tw-text-opacity:1;color:rgb(146 64 14 / var(--tw-text-opacity, 1))}.text-emerald-400{--tw-text-opacity:1;color:rgb(52 211 153 / var(--tw-text-opacity, 1))}.text-emerald-600{--tw-text-opacity:1;color:rgb(5 150 105 / var(--tw-text-opacity, 1))}.text-emerald-700{--tw-text-opacity:1;color:rgb(4 120 87 / var(--tw-text-opacity, 1))}.text-indigo-700{--tw-text-opacity:1;color:rgb(67 56 202 / var(--tw-text-opacity, 1))}.text-navy-900{--tw-text-opacity:1;color:rgb(10 25 47 / var(--tw-text-opacity, 1))}.text-navy-950{--tw-text-opacity:1;color:rgb(5 13 26 / var(--tw-text-opacity, 1))}.text-rose-300{--tw-text-opacity:1;color:rgb(253 164 175 / var(--tw-text-opacity, 1))}.text-rose-400{--tw-text-opacity:1;color:rgb(251 113 133 / var(--tw-text-opacity, 1))}.text-sky-300{--tw-text-opacity:1;color:rgb(125 211 252 / var(--tw-text-opacity, 1))}.text-sky-400{--tw-text-opacity:1;color:rgb(56 189 248 / var(--tw-text-opacity, 1))}.text-sky-600{--tw-text-opacity:1;color:rgb(2 132 199 / var(--tw-text-opacity, 1))}.text-sky-700{--tw-text-opacity:1;color:rgb(3 105 161 / var(--tw-text-opacity, 1))}.text-sky-900{--tw-text-opacity:1;color:rgb(12 74 110 / var(--tw-text-opacity, 1))}.text-slate-200{--tw-text-opacity:1;color:rgb(226 232 240 / var(--tw-text-opacity, 1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225 / var(--tw-text-opacity, 1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-emerald-300{--tw-text-opacity:1;color:rgb(110 231 183 / var(--tw-text-opacity, 1))}.underline{-webkit-text-decoration-line:underline;text-decoration-line:underline}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.opacity-10{opacity:0.1}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.outline-none{outline:2px solid transparent;outline-offset:2px}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.selection\:bg-sky-500 *::selection{--tw-bg-opacity:1;background-color:rgb(14 165 233 / var(--tw-bg-opacity, 1))}.selection\:text-white *::selection{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.selection\:bg-sky-500::selection{--tw-bg-opacity:1;background-color:rgb(14 165 233 / var(--tw-bg-opacity, 1))}.selection\:text-white::selection{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.hover\:border-sky-400\/60:hover{border-color:rgb(56 189 248 / 0.6)}.hover\:bg-amber-400:hover{--tw-bg-opacity:1;background-color:rgb(251 191 36 / var(--tw-bg-opacity, 1))}.hover\:bg-amber-600:hover{--tw-bg-opacity:1;background-color:rgb(217 119 6 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-600:hover{--tw-bg-opacity:1;background-color:rgb(5 150 105 / var(--tw-bg-opacity, 1))}.hover\:bg-sky-400:hover{--tw-bg-opacity:1;background-color:rgb(56 189 248 / var(--tw-bg-opacity, 1))}.hover\:bg-sky-500:hover{--tw-bg-opacity:1;background-color:rgb(14 165 233 / var(--tw-bg-opacity, 1))}.hover\:bg-sky-600:hover{--tw-bg-opacity:1;background-color:rgb(2 132 199 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-100:hover{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-200:hover{--tw-bg-opacity:1;background-color:rgb(226 232 240 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-300:hover{--tw-bg-opacity:1;background-color:rgb(203 213 225 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-700:hover{--tw-bg-opacity:1;background-color:rgb(51 65 85 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-800:hover{--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.hover\:text-amber-700:hover{--tw-text-opacity:1;color:rgb(180 83 9 / var(--tw-text-opacity, 1))}.hover\:text-amber-800:hover{--tw-text-opacity:1;color:rgb(146 64 14 / var(--tw-text-opacity, 1))}.hover\:text-emerald-700:hover{--tw-text-opacity:1;color:rgb(4 120 87 / var(--tw-text-opacity, 1))}.hover\:text-sky-400:hover{--tw-text-opacity:1;color:rgb(56 189 248 / var(--tw-text-opacity, 1))}.hover\:text-sky-700:hover{--tw-text-opacity:1;color:rgb(3 105 161 / var(--tw-text-opacity, 1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.focus\:border-sky-500:focus{--tw-border-opacity:1;border-color:rgb(14 165 233 / var(--tw-border-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-sky-500:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(14 165 233 / var(--tw-ring-opacity, 1))}.group:hover .group-hover\:scale-105{--tw-scale-x:1.05;--tw-scale-y:1.05;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.group:hover .group-hover\:text-sky-300{--tw-text-opacity:1;color:rgb(125 211 252 / var(--tw-text-opacity, 1))}@media (min-width: 640px){.sm\:inline{display:inline}.sm\:h-20{height:5rem}.sm\:h-28{height:7rem}.sm\:w-28{width:7rem}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:flex-row{flex-direction:row}.sm\:items-center{align-items:center}.sm\:gap-3{gap:0.75rem}.sm\:p-10{padding:2.5rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:py-24{padding-top:6rem;padding-bottom:6rem}.sm\:pb-24{padding-bottom:6rem}.sm\:pt-16{padding-top:4rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}.sm\:text-4xl{font-size:2.25rem;line-height:2.5rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}.sm\:text-xs{font-size:0.75rem;line-height:1rem}}@media (min-width: 768px){.md\:flex{display:flex}.md\:hidden{display:none}.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.md\:flex-row{flex-direction:row}.md\:items-end{align-items:flex-end}.md\:self-auto{align-self:auto}}@media (min-width: 1024px){.lg\:col-span-4{grid-column:span 4 / span 4}.lg\:col-span-8{grid-column:span 8 / span 8}.lg\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}.lg\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.lg\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.lg\:px-8{padding-left:2rem;padding-right:2rem}.lg\:text-5xl{font-size:3rem;line-height:1}}</style></head>
+<body class="antialiased selection:bg-sky-500 selection:text-white">
+
+    <!-- =====================================================================
+         BARRA DE NAVEGACIÓN SUPERIOR FIJA (STICKY NAVBAR)
+         ===================================================================== -->
+    <header class="sticky top-0 z-40 glass-nav border-b border-slate-800/80 text-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 sm:h-20">
+                <!-- Identidad / Logo -->
+                <a href="#docente" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-sky-500 to-blue-700 flex items-center justify-center font-bold text-white shadow-md border border-sky-400/30 group-hover:scale-105 transition-transform">
+                        FA
+                    </div>
+                    <div>
+                        <span class="block font-bold text-sm sm:text-base tracking-tight text-white">Fernando Arpe Sanchez</span>
+                        <span class="block text-[11px] sm:text-xs text-sky-300 font-medium tracking-wide">Portafolio Docente · Física UNMSM</span>
+                    </div>
+                </a>
+
+                <!-- Enlaces de Navegación Escritorio -->
+                <nav class="hidden md:flex items-center space-x-7 text-sm font-medium">
+                    <a href="#docente" class="nav-link text-slate-200 hover:text-sky-400 transition-colors py-1">Presentación Docente</a>
+                    <a href="#metodologias" class="nav-link text-slate-200 hover:text-sky-400 transition-colors py-1">Metodologías Activas</a>
+                    <a href="#recursos" class="nav-link text-slate-200 hover:text-sky-400 transition-colors py-1">Recursos Educativos</a>
+                    <a href="#tic" class="nav-link text-slate-200 hover:text-sky-400 transition-colors py-1">TIC Utilizadas</a>
+                </nav>
+
+                <!-- Botones de Acción Rápida -->
+                <div class="flex items-center gap-2 sm:gap-3">
+                    <button onclick="openConfigModal()" title="Configurar enlaces de tus 4 PDFs" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-amber-400 border border-amber-500/30 text-xs font-semibold transition-all shadow-sm">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                        </svg>
+                        <span class="hidden sm:inline">Configurar PDFs</span>
+                    </button>
+
+                    <!-- Botón Menú Móvil -->
+                    <button id="mobile-menu-btn" aria-label="Abrir menú" class="md:hidden p-2 rounded-xl text-slate-300 hover:text-white hover:bg-slate-800 focus:outline-none">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menú Desplegable Móvil -->
+        <div id="mobile-menu" class="hidden md:hidden bg-navy-900 border-t border-slate-800 px-4 pt-2 pb-4 space-y-1">
+            <a href="#docente" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-base font-medium text-slate-200 hover:bg-slate-800 hover:text-sky-400">1. Presentación del Docente</a>
+            <a href="#metodologias" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-base font-medium text-slate-200 hover:bg-slate-800 hover:text-sky-400">2. Metodologías Activas</a>
+            <a href="#recursos" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-base font-medium text-slate-200 hover:bg-slate-800 hover:text-sky-400">3. Recursos Educativos</a>
+            <a href="#tic" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-base font-medium text-slate-200 hover:bg-slate-800 hover:text-sky-400">4. TIC Utilizadas</a>
+        </div>
+    </header>
+
+    <!-- =====================================================================
+         SECCIÓN 1: PRESENTACIÓN DEL DOCENTE (#docente)
+         ===================================================================== -->
+    <section id="docente" class="hero-pattern text-white pt-12 pb-20 sm:pt-16 sm:pb-24 relative overflow-hidden">
+        <!-- Elementos decorativos sutiles de física (órbitas/vectores) -->
+        <div class="absolute right-0 top-0 opacity-10 pointer-events-none select-none">
+            <svg width="460" height="460" viewBox="0 0 400 400" fill="none">
+                <circle cx="250" cy="150" r="140" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="6 6"></circle>
+                <ellipse cx="250" cy="150" rx="180" ry="65" transform="rotate(-25 250 150)" stroke="#f59e0b" stroke-width="1.5"></ellipse>
+                <ellipse cx="250" cy="150" rx="180" ry="65" transform="rotate(35 250 150)" stroke="#38bdf8" stroke-width="1.5"></ellipse>
+                <circle cx="250" cy="150" r="14" fill="#38bdf8"></circle>
+            </svg>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <!-- Etiqueta Institucional -->
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-800/90 border border-slate-700 text-xs sm:text-sm text-sky-300 font-medium mb-8 shadow-sm">
+                <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
+                Universidad Nacional Mayor de San Marcos · Facultad de Ciencias Físicas
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                <!-- Columna Principal: Información del Docente -->
+                <div class="lg:col-span-8 space-y-6">
+                    <div class="flex flex-col sm:flex-row sm:items-center gap-5">
+                        <!-- Foto de Perfil del Docente en Formación -->
+                        <div class="w-24 h-24 sm:w-28 sm:h-28 rounded-2xl bg-gradient-to-tr from-sky-500 via-blue-600 to-indigo-700 p-0.5 shadow-xl shrink-0 overflow-hidden">
+                            <img id="docente-profile-img" src="https://drive.google.com/thumbnail?id=1opo6AGCL4CgGhosrNPIY0fzXKIQXfTjw&amp;sz=w800" alt="Foto de Fernando Domingo Arpe Sanchez" onerror="this.onerror=null; this.src='https://placehold.co/300x300/0a192f/38bdf8?text=FA';" class="w-full h-full rounded-2xl object-cover object-top bg-navy-900">
+                        </div>
+
+                        <div>
+                            <p class="text-amber-400 font-semibold text-sm uppercase tracking-wider mb-1">Portafolio de Metodología de la Enseñanza en Física</p>
+                            <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-tight">
+                                Fernando Domingo <span class="text-sky-400">Arpe Sanchez</span>
+                            </h1>
+                            <div class="flex flex-wrap items-center gap-x-4 gap-y-1 mt-2 text-sm text-slate-300">
+                                <span class="inline-flex items-center gap-1.5">
+                                    <svg class="w-4 h-4 text-sky-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"></path></svg>
+                                    Estudiante de Física · UNMSM
+                                </span>
+                                <span class="text-slate-600">•</span>
+                                <span class="inline-flex items-center gap-1.5 font-mono text-amber-300 bg-amber-500/10 px-2.5 py-0.5 rounded-lg border border-amber-500/20">
+                                    Código: 14130065
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <p class="font-academic text-slate-300 text-base sm:text-lg leading-relaxed max-w-3xl border-l-4 border-sky-500 pl-4 py-1 bg-slate-900/40 rounded-r-xl">
+                        "Enseñar Física trasciende la memorización de ecuaciones; consiste en cultivar el pensamiento crítico, la modelización matemática de la naturaleza y el asombro científico mediante experiencias activas, experimentales y tecnológicas."
+                    </p>
+
+                    <div class="space-y-3 text-slate-300 text-sm sm:text-base leading-relaxed max-w-3xl">
+                        <p>
+                            Soy <strong class="text-white">Fernando Domingo Arpe Sanchez</strong>, estudiante de la carrera profesional de <strong class="text-sky-300">Física</strong> en la <strong class="text-white">Universidad Nacional Mayor de San Marcos (UNMSM)</strong>. Mi formación combina el rigor del análisis físico y matemático con un fuerte compromiso por la didáctica de las ciencias.
+                        </p>
+                        <p>
+                            Como futuro educador, busco transformar la enseñanza de la Física aplicando metodologías activas como <strong class="text-white">Flipped Learning</strong>, el <strong class="text-white">Aprendizaje Basado en Casos (ABC)</strong> y el <strong class="text-white">Aprendizaje Orientado a Proyectos (AOP)</strong>, integrando recursos educativos digitales, simulación computacional y un enfoque humanista y crítico-reflexivo.
+                        </p>
+                    </div>
+
+                    <!-- Botón Secundario de Navegación -->
+                    <div class="flex flex-wrap items-center gap-4 pt-2">
+                        <a href="#recursos" class="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl bg-slate-800/90 hover:bg-slate-700 text-white font-semibold text-sm sm:text-base border border-slate-700 transition-all">
+                            Explorar los 4 Entregables y Recursos
+                            <svg class="w-4 h-4 text-sky-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Columna Lateral: Tarjeta de Filosofía y Ejes del Portafolio -->
+                <div class="lg:col-span-4">
+                    <div class="bg-navy-800/90 border border-slate-700/80 rounded-2xl p-6 shadow-2xl backdrop-blur-sm space-y-5">
+                        <div class="flex items-center justify-between border-b border-slate-700 pb-3">
+                            <h2 class="font-bold text-white text-base flex items-center gap-2">
+                                <span class="w-2.5 h-2.5 rounded-full bg-sky-400"></span>
+                                Enfoque Pedagógico
+                            </h2>
+                            <span class="text-xs font-medium text-amber-400 bg-amber-500/10 px-2.5 py-1 rounded-lg">2026</span>
+                        </div>
+
+                        <ul class="space-y-4 text-sm">
+                            <li class="flex items-start gap-3">
+                                <div class="w-8 h-8 rounded-lg bg-sky-500/15 text-sky-400 flex items-center justify-center shrink-0 mt-0.5 font-bold">01</div>
+                                <div>
+                                    <h3 class="font-semibold text-white">Aprendizaje Significativo</h3>
+                                    <p class="text-slate-400 text-xs mt-0.5 leading-relaxed">Conexión entre fenómenos cotidianos, experimentación y formalismo físico-matemático.</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <div class="w-8 h-8 rounded-lg bg-amber-500/15 text-amber-400 flex items-center justify-center shrink-0 mt-0.5 font-bold">02</div>
+                                <div>
+                                    <h3 class="font-semibold text-white">Protagonismo Estudiantil</h3>
+                                    <p class="text-slate-400 text-xs mt-0.5 leading-relaxed">Implementación de Aula Invertida, estudio de casos reales y proyectos de indagación.</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <div class="w-8 h-8 rounded-lg bg-emerald-500/15 text-emerald-400 flex items-center justify-center shrink-0 mt-0.5 font-bold">03</div>
+                                <div>
+                                    <h3 class="font-semibold text-white">Integración Tecnológica</h3>
+                                    <p class="text-slate-400 text-xs mt-0.5 leading-relaxed">Uso de laboratorios virtuales (PhET), modelamiento (GeoGebra/Octave) y videoanálisis (Tracker).</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         SECCIÓN 2: METODOLOGÍAS ACTIVAS (#metodologias)
+         ===================================================================== -->
+    <section id="metodologias" class="py-16 sm:py-24 bg-white border-b border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Encabezado de Sección -->
+            <div class="max-w-3xl mb-12">
+                <span class="inline-block text-xs font-bold uppercase tracking-widest text-sky-600 bg-sky-50 px-3 py-1 rounded-full border border-sky-200 mb-3">
+                    Estrategias Didácticas
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 tracking-tight">
+                    Metodologías Activas en la Enseñanza de la Física
+                </h2>
+                <p class="mt-3 text-slate-600 text-base sm:text-lg leading-relaxed">
+                    Transformación del aula tradicional hacia espacios dinámicos donde el estudiante observa, formula hipótesis, modela y resuelve problemas físicos auténticos.
+                </p>
+            </div>
+
+            <!-- Pestañas Interactivas de Selección Rápida -->
+            <div class="flex flex-wrap gap-2 mb-8 border-b border-slate-200 pb-4" role="tablist">
+                <button onclick="selectMethodology('all')" id="tab-all" class="method-tab px-4 py-2 rounded-xl text-sm font-semibold bg-navy-900 text-white shadow-sm transition-all">
+                    Vista General (3 Metodologías)
+                </button>
+                <button onclick="selectMethodology('flipped')" id="tab-flipped" class="method-tab px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all">
+                    1. Flipped Learning
+                </button>
+                <button onclick="selectMethodology('abc')" id="tab-abc" class="method-tab px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all">
+                    2. Aprendizaje Basado en Casos (ABC)
+                </button>
+                <button onclick="selectMethodology('aop')" id="tab-aop" class="method-tab px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all">
+                    3. Aprendizaje Orientado a Proyectos (AOP)
+                </button>
+            </div>
+
+            <!-- Grid de Tarjetas de Metodologías Activas -->
+            <div id="methodologies-grid" class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                
+                <!-- TARJETA 1: FLIPPED LEARNING -->
+                <article data-method="flipped" class="method-card card-hover flex flex-col justify-between bg-slate-50 rounded-2xl border border-slate-200/90 p-7 shadow-sm relative overflow-hidden">
+                    <div class="absolute top-0 inset-x-0 h-1.5 bg-gradient-to-r from-sky-500 to-blue-600"></div>
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <div class="w-12 h-12 rounded-2xl bg-sky-100 text-sky-700 flex items-center justify-center">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"></path>
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                </svg>
+                            </div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-sky-700 bg-sky-100/80 px-3 py-1 rounded-full">Aula Invertida</span>
+                        </div>
+
+                        <h3 class="text-xl font-bold text-navy-900 mb-3">Flipped Learning</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-5">
+                            Invierte la estructura tradicional de la clase: los estudiantes revisan conceptos teóricos y demostraciones fenomenológicas en casa mediante recursos multimedia, destinando el tiempo presencial a la experimentación guiada y resolución colaborativa de problemas.
+                        </p>
+
+                        <div class="bg-white rounded-xl p-4 border border-slate-200/80 space-y-2.5 mb-6">
+                            <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500">Aplicación en Física:</h4>
+                            <ul class="text-xs text-slate-700 space-y-2">
+                                <li class="flex items-start gap-2">
+                                    <span class="text-sky-600 font-bold">•</span>
+                                    <span><strong>Antes de clase:</strong> Cápsulas en video sobre Cinemática/Dinámica y exploración previa en simuladores PhET.</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-sky-600 font-bold">•</span>
+                                    <span><strong>Durante la clase:</strong> Diagnóstico rápido (Kahoot/Quizizz), debate conceptual y talleres de modelamiento en equipos.</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-sky-600 font-bold">•</span>
+                                    <span><strong>Después de clase:</strong> Retroalimentación personalizada y autoevaluación reflexiva.</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="pt-2">
+                        <button onclick="openPdfModal('flipped')" class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-navy-900 hover:bg-sky-600 text-white font-semibold text-sm transition-colors shadow-sm">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z"></path>
+                            </svg>
+                            Ver Documento: Flipped Learning (PDF)
+                        </button>
+                    </div>
+                </article>
+
+                <!-- TARJETA 2: APRENDIZAJE BASADO EN CASOS (ABC) -->
+                <article data-method="abc" class="method-card card-hover flex flex-col justify-between bg-slate-50 rounded-2xl border border-slate-200/90 p-7 shadow-sm relative overflow-hidden">
+                    <div class="absolute top-0 inset-x-0 h-1.5 bg-gradient-to-r from-amber-500 to-orange-600"></div>
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <div class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-700 flex items-center justify-center">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"></path>
+                                </svg>
+                            </div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-amber-700 bg-amber-100/80 px-3 py-1 rounded-full">Estudio de Casos</span>
+                        </div>
+
+                        <h3 class="text-xl font-bold text-navy-900 mb-3">Aprendizaje Basado en Casos (ABC)</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-5">
+                            Sitúa al estudiante frente a situaciones reales, narrativas técnicas o incidentes físicos complejos que requieren analizar variables, aplicar leyes fundamentales de la Física y sustentar decisiones basadas en evidencia cuantitativa.
+                        </p>
+
+                        <div class="bg-white rounded-xl p-4 border border-slate-200/80 space-y-2.5 mb-6">
+                            <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500">Aplicación en Física:</h4>
+                            <ul class="text-xs text-slate-700 space-y-2">
+                                <li class="flex items-start gap-2">
+                                    <span class="text-amber-600 font-bold">•</span>
+                                    <span><strong>Contexto Real:</strong> Análisis de seguridad vial (frenado y fricción), estabilidad estructural o eficiencia energética.</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-amber-600 font-bold">•</span>
+                                    <span><strong>Indagación:</strong> Identificación de hipótesis físicas, diagramas de cuerpo libre y estimación de órdenes de magnitud.</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-amber-600 font-bold">•</span>
+                                    <span><strong>Argumentación:</strong> Discusión plenaria comparando distintos modelos de solución.</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="pt-2">
+                        <button onclick="openPdfModal('abc')" class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-navy-900 hover:bg-amber-600 text-white font-semibold text-sm transition-colors shadow-sm">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z"></path>
+                            </svg>
+                            Ver Documento: Metodología ABC (PDF)
+                        </button>
+                    </div>
+                </article>
+
+                <!-- TARJETA 3: APRENDIZAJE ORIENTADO A PROYECTOS (AOP) -->
+                <article data-method="aop" class="method-card card-hover flex flex-col justify-between bg-slate-50 rounded-2xl border border-slate-200/90 p-7 shadow-sm relative overflow-hidden">
+                    <div class="absolute top-0 inset-x-0 h-1.5 bg-gradient-to-r from-emerald-500 to-teal-600"></div>
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <div class="w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"></path>
+                                </svg>
+                            </div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-emerald-700 bg-emerald-100/80 px-3 py-1 rounded-full">Indagación y Diseño</span>
+                        </div>
+
+                        <h3 class="text-xl font-bold text-navy-900 mb-3">Aprendizaje Orientado a Proyectos (AOP)</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-5">
+                            Promueve que los estudiantes diseñen, construyan y validen prototipos experimentales o simulaciones computacionales a lo largo de varias semanas, integrando teoría física, instrumentación y comunicación científica.
+                        </p>
+
+                        <div class="bg-white rounded-xl p-4 border border-slate-200/80 space-y-2.5 mb-6">
+                            <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500">Aplicación en Física:</h4>
+                            <ul class="text-xs text-slate-700 space-y-2">
+                                <li class="flex items-start gap-2">
+                                    <span class="text-emerald-600 font-bold">•</span>
+                                    <span><strong>Prototipado:</strong> Construcción de cohetes de agua, péndulos acoplados o circuitos de sensores con bajo costo.</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-emerald-600 font-bold">•</span>
+                                    <span><strong>Toma de Datos:</strong> Videoanálisis con Tracker y ajuste de curvas experimentales con cálculo de incertidumbre.</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-emerald-600 font-bold">•</span>
+                                    <span><strong>Producto Final:</strong> Informe científico en formato artículo (LaTeX) y feria de divulgación.</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="pt-2">
+                        <button onclick="openPdfModal('link')" class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-navy-900 hover:bg-emerald-600 text-white font-semibold text-sm transition-colors shadow-sm">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1"></path>
+                            </svg>
+                            Ver Documento: Proyecto Final (PDF)
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         SECCIÓN 3: RECURSOS EDUCATIVOS Y ENTREGABLES PDF (#recursos)
+         ===================================================================== -->
+    <section id="recursos" class="py-16 sm:py-24 bg-slate-50 border-b border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Bloque Destacado: 4 Documentos Entregables Oficiales (PDF) -->
+            <div class="bg-navy-900 rounded-3xl p-6 sm:p-10 text-white shadow-xl mb-16 relative overflow-hidden border border-slate-800">
+                <div class="absolute right-0 bottom-0 opacity-10 pointer-events-none">
+                    <svg width="280" height="280" viewBox="0 0 24 24" fill="currentColor"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8l-6-6zm4 18H6V4h7v5h5v11z"></path></svg>
+                </div>
+
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8 relative z-10">
+                    <div>
+                        <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest text-amber-400 bg-amber-500/10 border border-amber-500/20 px-3 py-1 rounded-full mb-3">
+                            Documentación del Curso
+                        </span>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-white">
+                            Entregables Académicos del Portafolio (PDF)
+                        </h2>
+                        <p class="text-slate-300 text-sm sm:text-base mt-2 max-w-2xl">
+                            Acceso directo a los cuatro documentos fundamentales desarrollados durante la asignatura de Metodología de la Enseñanza en Física.
+                        </p>
+                    </div>
+
+                    <button onclick="openConfigModal()" class="self-start md:self-auto inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-navy-950 font-bold text-xs sm:text-sm transition-all shadow-md">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"></path></svg>
+                        Vincular mis enlaces Drive / PDF
+                    </button>
+                </div>
+
+                <!-- Grid de los 4 Trabajos Obligatorios -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 relative z-10">
+                    
+                    <!-- PDF 1: Perfil Docente -->
+                    <div class="bg-navy-800/90 border border-slate-700/80 rounded-2xl p-5 flex flex-col justify-between hover:border-sky-400/60 transition-all group">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="w-10 h-10 rounded-xl bg-rose-500/15 text-rose-400 border border-rose-500/20 flex items-center justify-center font-bold text-xs">PDF</span>
+                                <span id="badge-perfil" class="text-[11px] font-bold px-2 py-0.5 rounded-md bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">PDF Enlazado ✓</span>
+                            </div>
+                            <h3 class="font-bold text-white text-base group-hover:text-sky-300 transition-colors">Perfil Docente</h3>
+                            <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">
+                                Presentación biográfica, formación en Física (UNMSM), identidad profesional y visión pedagógica.
+                            </p>
+                        </div>
+                        <div class="mt-5 pt-4 border-t border-slate-700/70 flex items-center gap-2">
+                            <button onclick="openPdfModal('perfil')" class="flex-1 py-2 px-3 rounded-xl bg-sky-500 hover:bg-sky-400 text-navy-950 font-bold text-xs text-center transition-colors">
+                                Abrir / Vista Previa
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- PDF 2: Flipped Learning -->
+                    <div class="bg-navy-800/90 border border-slate-700/80 rounded-2xl p-5 flex flex-col justify-between hover:border-sky-400/60 transition-all group">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="w-10 h-10 rounded-xl bg-rose-500/15 text-rose-400 border border-rose-500/20 flex items-center justify-center font-bold text-xs">PDF</span>
+                                <span id="badge-flipped" class="text-[11px] font-bold px-2 py-0.5 rounded-md bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">PDF Enlazado ✓</span>
+                            </div>
+                            <h3 class="font-bold text-white text-base group-hover:text-sky-300 transition-colors">Flipped Learning</h3>
+                            <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">
+                                Diseño de sesión de aprendizaje invertida para Física, secuencia didáctica y actividades pre-clase.
+                            </p>
+                        </div>
+                        <div class="mt-5 pt-4 border-t border-slate-700/70 flex items-center gap-2">
+                            <button onclick="openPdfModal('flipped')" class="flex-1 py-2 px-3 rounded-xl bg-sky-500 hover:bg-sky-400 text-navy-950 font-bold text-xs text-center transition-colors">
+                                Abrir / Vista Previa
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- PDF 3: Metodología ABC -->
+                    <div class="bg-navy-800/90 border border-slate-700/80 rounded-2xl p-5 flex flex-col justify-between hover:border-sky-400/60 transition-all group">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="w-10 h-10 rounded-xl bg-rose-500/15 text-rose-400 border border-rose-500/20 flex items-center justify-center font-bold text-xs">PDF</span>
+                                <span id="badge-abc" class="text-[11px] font-bold px-2 py-0.5 rounded-md bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">PDF Enlazado ✓</span>
+                            </div>
+                            <h3 class="font-bold text-white text-base group-hover:text-sky-300 transition-colors">Metodología ABC</h3>
+                            <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">
+                                Estudio de caso aplicado a fenómenos físicos reales, guía de análisis y rúbrica de evaluación.
+                            </p>
+                        </div>
+                        <div class="mt-5 pt-4 border-t border-slate-700/70 flex items-center gap-2">
+                            <button onclick="openPdfModal('abc')" class="flex-1 py-2 px-3 rounded-xl bg-sky-500 hover:bg-sky-400 text-navy-950 font-bold text-xs text-center transition-colors">
+                                Abrir / Vista Previa
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- PDF 4: Proyecto Final -->
+                    <div class="bg-navy-800/90 border border-slate-700/80 rounded-2xl p-5 flex flex-col justify-between hover:border-sky-400/60 transition-all group">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="w-10 h-10 rounded-xl bg-rose-500/15 text-rose-400 border border-rose-500/20 flex items-center justify-center font-bold text-xs">PDF</span>
+                                <span id="badge-link" class="text-[11px] font-bold px-2 py-0.5 rounded-md bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">PDF Enlazado ✓</span>
+                            </div>
+                            <h3 class="font-bold text-white text-base group-hover:text-sky-300 transition-colors">Proyecto Final</h3>
+                            <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">
+                                Guía de Orientación Investigativa (UNMSM) con enlace directo y evidencias del trabajo grupal.
+                            </p>
+                        </div>
+                        <div class="mt-5 pt-4 border-t border-slate-700/70 flex items-center gap-2">
+                            <button onclick="openPdfModal('link')" class="flex-1 py-2 px-3 rounded-xl bg-sky-500 hover:bg-sky-400 text-navy-950 font-bold text-xs text-center transition-colors">
+                                Abrir / Vista Previa
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Galería Filtrable de Recursos Educativos Complementarios -->
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+                <div>
+                    <span class="inline-block text-xs font-bold uppercase tracking-widest text-sky-600 bg-sky-100/70 px-3 py-1 rounded-full border border-sky-200 mb-3">
+                        Banco Didáctico
+                    </span>
+                    <h2 class="text-3xl font-extrabold text-navy-900 tracking-tight">
+                        Recursos Educativos para Física
+                    </h2>
+                    <p class="mt-2 text-slate-600 text-base max-w-2xl">
+                        Materiales diseñados y seleccionados para fortalecer la comprensión conceptual, experimental y matemática de los estudiantes.
+                    </p>
+                </div>
+
+                <!-- Botones de Filtro -->
+                <div class="flex flex-wrap gap-2" id="resource-filters">
+                    <button onclick="filterResources('todos')" class="res-filter-btn active px-3.5 py-2 rounded-xl text-xs font-bold bg-navy-900 text-white transition-all">
+                        Todos
+                    </button>
+                    <button onclick="filterResources('simulacion')" class="res-filter-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-white text-slate-700 border border-slate-200 hover:bg-slate-100 transition-all">
+                        Simulaciones
+                    </button>
+                    <button onclick="filterResources('laboratorio')" class="res-filter-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-white text-slate-700 border border-slate-200 hover:bg-slate-100 transition-all">
+                        Guías de Laboratorio
+                    </button>
+                    <button onclick="filterResources('evaluacion')" class="res-filter-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-white text-slate-700 border border-slate-200 hover:bg-slate-100 transition-all">
+                        Fichas y Evaluación
+                    </button>
+                </div>
+            </div>
+
+            <!-- Cuadrícula de Recursos Didácticos -->
+            <div id="resources-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <!-- Recurso 1 -->
+                <div data-category="simulacion" class="resource-item card-hover bg-white rounded-2xl border border-slate-200/90 p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-sky-50 text-sky-700 border border-sky-200">Simulación Interactiva</span>
+                            <span class="text-xs text-slate-400 font-medium">Mecánica Clásica</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-navy-900 mb-2">Movimiento Parabólico y Proyectiles</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                            Guía exploratoria utilizando simulaciones PhET para analizar la independencia de movimientos, ángulo óptimo de alcance y resistencia del aire.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs">
+                        <span class="text-slate-500 font-medium">Herramienta: PhET Colorado</span>
+                        <a href="https://phet.colorado.edu/es/simulations/projectile-motion" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 font-bold text-sky-600 hover:text-sky-700">
+                            Explorar recurso
+                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Recurso 2 -->
+                <div data-category="laboratorio" class="resource-item card-hover bg-white rounded-2xl border border-slate-200/90 p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200">Guía de Laboratorio</span>
+                            <span class="text-xs text-slate-400 font-medium">Oscilaciones</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-navy-900 mb-2">Videoanálisis del Péndulo Simple</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                            Protocolo experimental para medir la aceleración de la gravedad local mediante grabación con smartphone y rastreo cuadro a cuadro en Tracker.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs">
+                        <span class="text-slate-500 font-medium">Herramienta: Tracker Video</span>
+                        <a href="https://physlets.org/tracker/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 font-bold text-emerald-600 hover:text-emerald-700">
+                            Ver software
+                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Recurso 3 -->
+                <div data-category="evaluacion" class="resource-item card-hover bg-white rounded-2xl border border-slate-200/90 p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-amber-50 text-amber-700 border border-amber-200">Ficha y Evaluación</span>
+                            <span class="text-xs text-slate-400 font-medium">Leyes de Newton</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-navy-900 mb-2">Test Conceptual de Fuerza y Movimiento (FCI)</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                            Instrumento diagnóstico interactivo orientado a identificar ideas previas y concepciones alternativas sobre inercia y acción-reacción.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs">
+                        <span class="text-slate-500 font-medium">Formato: Cuestionario Activo</span>
+                        <button onclick="openPdfModal('flipped')" class="inline-flex items-center gap-1 font-bold text-amber-600 hover:text-amber-700">
+                            Ver en Flipped PDF
+                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Recurso 4 -->
+                <div data-category="simulacion" class="resource-item card-hover bg-white rounded-2xl border border-slate-200/90 p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-sky-50 text-sky-700 border border-sky-200">Simulación Interactiva</span>
+                            <span class="text-xs text-slate-400 font-medium">Ondas y Óptica</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-navy-900 mb-2">Modelamiento Geométrico de Interferencia</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                            Applet dinámico diseñado en GeoGebra para visualizar la superposición de ondas armónicas, nodos, antinodos y difracción de doble rendija.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs">
+                        <span class="text-slate-500 font-medium">Herramienta: GeoGebra</span>
+                        <a href="https://www.geogebra.org/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 font-bold text-sky-600 hover:text-sky-700">
+                            Abrir GeoGebra
+                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Recurso 5 -->
+                <div data-category="laboratorio" class="resource-item card-hover bg-white rounded-2xl border border-slate-200/90 p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200">Guía de Laboratorio</span>
+                            <span class="text-xs text-slate-400 font-medium">Electromagnetismo</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-navy-900 mb-2">Circuitos DC y Ley de Ohm en Laboratorio</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                            Ficha estructurada para el montaje de circuitos serie-paralelo, medición de diferencia de potencial e intensidad de corriente con multímetro.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs">
+                        <span class="text-slate-500 font-medium">Herramienta: PhET Circuitos DC</span>
+                        <a href="https://phet.colorado.edu/es/simulations/circuit-construction-kit-dc" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 font-bold text-emerald-600 hover:text-emerald-700">
+                            Explorar recurso
+                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Recurso 6 -->
+                <div data-category="evaluacion" class="resource-item card-hover bg-white rounded-2xl border border-slate-200/90 p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-amber-50 text-amber-700 border border-amber-200">Ficha y Evaluación</span>
+                            <span class="text-xs text-slate-400 font-medium">Rúbrica Analítica</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-navy-900 mb-2">Rúbrica de Resolución de Casos Físicos</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                            Matriz de evaluación formativa que valora el planteamiento físico, representación vectorial, coherencia dimensional y argumentación científica.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs">
+                        <span class="text-slate-500 font-medium">Metodología: ABC / AOP</span>
+                        <button onclick="openPdfModal('abc')" class="inline-flex items-center gap-1 font-bold text-amber-600 hover:text-amber-700">
+                            Ver en ABC PDF
+                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         SECCIÓN 4: TIC UTILIZADAS (#tic)
+         ===================================================================== -->
+    <section id="tic" class="py-16 sm:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mb-14">
+                <span class="inline-block text-xs font-bold uppercase tracking-widest text-sky-600 bg-sky-50 px-3 py-1 rounded-full border border-sky-200 mb-3">
+                    Ecosistema Digital
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 tracking-tight">
+                    TIC Utilizadas en la Enseñanza de la Física
+                </h2>
+                <p class="mt-3 text-slate-600 text-base sm:text-lg leading-relaxed">
+                    Herramientas digitales seleccionadas estratégicamente para visualizar fenómenos abstractos, procesar datos experimentales y fomentar la colaboración activa.
+                </p>
+            </div>
+
+            <!-- 4 Categorías de TIC -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                
+                <!-- Categoría 1: Simulación y Modelamiento -->
+                <div class="bg-slate-50 rounded-2xl border border-slate-200/90 p-7 card-hover">
+                    <div class="flex items-center gap-3.5 mb-6">
+                        <div class="w-12 h-12 rounded-2xl bg-sky-600 text-white flex items-center justify-center shadow-md">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-bold text-navy-900">Simulación y Modelamiento Físico</h3>
+                            <p class="text-xs text-slate-500">Visualización fenomenológica y análisis numérico</p>
+                        </div>
+                    </div>
+
+                    <div class="space-y-4">
+                        <div class="bg-white p-4 rounded-xl border border-slate-200/70">
+                            <div class="flex items-center justify-between">
+                                <span class="font-bold text-sm text-navy-900">PhET Interactive Simulations</span>
+                                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-sky-100 text-sky-700">Laboratorios Virtuales</span>
+                            </div>
+                            <p class="text-xs text-slate-600 mt-1">Exploración interactiva de leyes físicas mediante manipulación de variables en tiempo real.</p>
+                        </div>
+
+                        <div class="bg-white p-4 rounded-xl border border-slate-200/70">
+                            <div class="flex items-center justify-between">
+                                <span class="font-bold text-sm text-navy-900">GeoGebra</span>
+                                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-sky-100 text-sky-700">Geometría y Vectores</span>
+                            </div>
+                            <p class="text-xs text-slate-600 mt-1">Construcción de diagramas vectoriales, cinemática gráfica y modelamiento de funciones físicas.</p>
+                        </div>
+
+                        <div class="bg-white p-4 rounded-xl border border-slate-200/70">
+                            <div class="flex items-center justify-between">
+                                <span class="font-bold text-sm text-navy-900">Tracker Video Analysis &amp; MATLAB / Octave</span>
+                                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-sky-100 text-sky-700">Datos y Cálculo</span>
+                            </div>
+                            <p class="text-xs text-slate-600 mt-1">Extracción de trayectorias reales desde video y simulación numérica de ecuaciones diferenciales.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Categoría 2: Edición Científica y Documentación -->
+                <div class="bg-slate-50 rounded-2xl border border-slate-200/90 p-7 card-hover">
+                    <div class="flex items-center gap-3.5 mb-6">
+                        <div class="w-12 h-12 rounded-2xl bg-indigo-600 text-white flex items-center justify-center shadow-md">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-bold text-navy-900">Edición Científica y Documentación</h3>
+                            <p class="text-xs text-slate-500">Producción de guías, informes y material didáctico</p>
+                        </div>
+                    </div>
+
+                    <div class="space-y-4">
+                        <div class="bg-white p-4 rounded-xl border border-slate-200/70">
+                            <div class="flex items-center justify-between">
+                                <span class="font-bold text-sm text-navy-900">LaTeX / Overleaf</span>
+                                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-indigo-100 text-indigo-700">Tipografía Científica</span>
+                            </div>
+                            <p class="text-xs text-slate-600 mt-1">Redacción rigurosa de guías de problemas, ecuaciones físicas, diagramas TikZ y artículos académicos.</p>
+                        </div>
+
+                        <div class="bg-white p-4 rounded-xl border border-slate-200/70">
+                            <div class="flex items-center justify-between">
+                                <span class="font-bold text-sm text-navy-900">Microsoft Office (Word, PowerPoint, Excel)</span>
+                                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-indigo-100 text-indigo-700">Ofimática y Análisis</span>
+                            </div>
+                            <p class="text-xs text-slate-600 mt-1">Diseño de presentaciones visuales estructuradas, fichas de sesión y procesamiento estadístico de datos experimentales.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Categoría 3: Gestión y Colaboración -->
+                <div class="bg-slate-50 rounded-2xl border border-slate-200/90 p-7 card-hover">
+                    <div class="flex items-center gap-3.5 mb-6">
+                        <div class="w-12 h-12 rounded-2xl bg-amber-600 text-white flex items-center justify-center shadow-md">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-bold text-navy-900">Gestión y Colaboración Digital</h3>
+                            <p class="text-xs text-slate-500">Organización del aula y publicación abierta</p>
+                        </div>
+                    </div>
+
+                    <div class="space-y-4">
+                        <div class="bg-white p-4 rounded-xl border border-slate-200/70">
+                            <div class="flex items-center justify-between">
+                                <span class="font-bold text-sm text-navy-900">Google Workspace (Drive, Docs, Forms)</span>
+                                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-amber-100 text-amber-800">Nube Colaborativa</span>
+                            </div>
+                            <p class="text-xs text-slate-600 mt-1">Almacenamiento de portafolios, trabajo cooperativo síncrono y recopilación de evidencias estudiantiles.</p>
+                        </div>
+
+                        <div class="bg-white p-4 rounded-xl border border-slate-200/70">
+                            <div class="flex items-center justify-between">
+                                <span class="font-bold text-sm text-navy-900">Notion &amp; GitHub Pages / Netlify</span>
+                                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-amber-100 text-amber-800">Portafolio Web</span>
+                            </div>
+                            <p class="text-xs text-slate-600 mt-1">Curaduría de recursos educativos y despliegue web accesible para compartir experiencias de aprendizaje.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Categoría 4: Evaluación e Interacción -->
+                <div class="bg-slate-50 rounded-2xl border border-slate-200/90 p-7 card-hover">
+                    <div class="flex items-center gap-3.5 mb-6">
+                        <div class="w-12 h-12 rounded-2xl bg-emerald-600 text-white flex items-center justify-center shadow-md">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-bold text-navy-900">Evaluación Formativa e Interacción</h3>
+                            <p class="text-xs text-slate-500">Gamificación y retroalimentación inmediata</p>
+                        </div>
+                    </div>
+
+                    <div class="space-y-4">
+                        <div class="bg-white p-4 rounded-xl border border-slate-200/70">
+                            <div class="flex items-center justify-between">
+                                <span class="font-bold text-sm text-navy-900">Kahoot! &amp; Quizizz</span>
+                                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-emerald-100 text-emerald-700">Gamificación</span>
+                            </div>
+                            <p class="text-xs text-slate-600 mt-1">Verificación dinámica de aprendizajes previos en sesiones de Aula Invertida y refuerzo conceptual.</p>
+                        </div>
+
+                        <div class="bg-white p-4 rounded-xl border border-slate-200/70">
+                            <div class="flex items-center justify-between">
+                                <span class="font-bold text-sm text-navy-900">Mentimeter</span>
+                                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-emerald-100 text-emerald-700">Participación Activa</span>
+                            </div>
+                            <p class="text-xs text-slate-600 mt-1">Nubes de palabras, votaciones de hipótesis físicas (Peer Instruction) y sondeos anónimos en tiempo real.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         FOOTER / PIE DE PÁGINA
+         ===================================================================== -->
+    <footer class="bg-navy-950 text-slate-400 border-t border-slate-800/80 pt-12 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-8 border-b border-slate-800">
+                <div>
+                    <div class="flex items-center gap-3 text-white mb-3">
+                        <div class="w-9 h-9 rounded-xl bg-sky-500/20 border border-sky-500/40 flex items-center justify-center font-bold text-sky-400">
+                            FA
+                        </div>
+                        <span class="font-bold text-base">Fernando Domingo Arpe Sanchez</span>
+                    </div>
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                        Portafolio Educativo Digital elaborado para la asignatura de <strong>Metodología de la Enseñanza en Física</strong>.
+                    </p>
+                    <p class="text-xs text-amber-400/90 font-mono mt-2">
+                        UNMSM · Facultad de Ciencias Físicas · Código: 14130065
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-semibold text-sm mb-3">Secciones del Portafolio</h4>
+                    <ul class="space-y-2 text-xs">
+                        <li><a href="#docente" class="hover:text-sky-400 transition-colors">1. Presentación del Docente</a></li>
+                        <li><a href="#metodologias" class="hover:text-sky-400 transition-colors">2. Metodologías Activas (Flipped, ABC, AOP)</a></li>
+                        <li><a href="#recursos" class="hover:text-sky-400 transition-colors">3. Recursos Educativos y Entregables PDF</a></li>
+                        <li><a href="#tic" class="hover:text-sky-400 transition-colors">4. TIC Utilizadas</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-semibold text-sm mb-3">Entregables PDF</h4>
+                    <ul class="space-y-2 text-xs">
+                        <li><button onclick="openPdfModal('perfil')" class="hover:text-sky-400 transition-colors text-left">• Perfil Docente (PDF)</button></li>
+                        <li><button onclick="openPdfModal('flipped')" class="hover:text-sky-400 transition-colors text-left">• Flipped Learning (PDF)</button></li>
+                        <li><button onclick="openPdfModal('abc')" class="hover:text-sky-400 transition-colors text-left">• Metodología ABC (PDF)</button></li>
+                        <li><button onclick="openPdfModal('link')" class="hover:text-sky-400 transition-colors text-left">• Proyecto Final (PDF)</button></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+                <p>© 2026 Fernando Domingo Arpe Sanchez. Todos los derechos reservados.</p>
+                <p>Metodología de la Enseñanza en Física · Universidad Nacional Mayor de San Marcos</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =====================================================================
+         MODAL 1: VISOR Y DETALLE DE DOCUMENTOS PDF
+         ===================================================================== -->
+    <div id="pdf-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-navy-950/80 backdrop-blur-sm p-4">
+        <div class="bg-white rounded-2xl max-w-4xl w-full max-h-[90vh] flex flex-col shadow-2xl overflow-hidden border border-slate-200 fade-in">
+            <!-- Cabecera Modal -->
+            <div class="flex items-center justify-between px-6 py-4 bg-navy-900 text-white">
+                <div class="flex items-center gap-3">
+                    <span class="px-2.5 py-1 rounded-lg bg-rose-500/20 text-rose-300 border border-rose-500/30 font-bold text-xs">PDF</span>
+                    <h3 id="modal-pdf-title" class="font-bold text-base sm:text-lg">Título del Documento</h3>
+                </div>
+                <button onclick="closePdfModal()" class="p-1.5 rounded-xl text-slate-300 hover:text-white hover:bg-slate-800 transition-colors">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                </button>
+            </div>
+
+            <!-- Cuerpo Modal -->
+            <div id="modal-pdf-body" class="p-6 overflow-y-auto flex-1 space-y-4">
+                <!-- Se rellena dinámicamente con JS -->
+            </div>
+
+            <!-- Pie Modal -->
+            <div class="px-6 py-4 bg-slate-50 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3">
+                <button onclick="closePdfModal(); openConfigModal();" class="text-xs font-semibold text-amber-700 hover:text-amber-800 underline">
+                    ¿Aún no vinculas este PDF? Pegar enlace aquí
+                </button>
+                <div class="flex items-center gap-3">
+                    <a id="modal-pdf-external" href="#" target="_blank" rel="noopener noreferrer" class="hidden inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-sky-600 hover:bg-sky-500 text-white font-semibold text-xs sm:text-sm transition-colors">
+                        Abrir en pestaña nueva / Descargar
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                    </a>
+                    <button onclick="closePdfModal()" class="px-4 py-2 rounded-xl bg-slate-200 hover:bg-slate-300 text-slate-800 font-semibold text-xs sm:text-sm transition-colors">
+                        Cerrar
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         MODAL 2: CONFIGURADOR DE ENLACES PDF Y EXPORTACIÓN HTML
+         ===================================================================== -->
+    <div id="config-modal" class="fixed inset-0 z-50 items-center justify-center bg-navy-950/80 backdrop-blur-sm p-4 flex">
+        <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[90vh] flex flex-col shadow-2xl overflow-hidden border border-slate-200 fade-in">
+            <div class="flex items-center justify-between px-6 py-4 bg-navy-900 text-white">
+                <div>
+                    <h3 class="font-bold text-base sm:text-lg">Configurar Enlaces de tus 4 PDFs</h3>
+                    <p class="text-xs text-sky-300">Pega los enlaces de Google Drive (públicos) o GitHub y descarga tu web lista</p>
+                </div>
+                <button onclick="closeConfigModal()" class="p-1.5 rounded-xl text-slate-300 hover:text-white hover:bg-slate-800">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                </button>
+            </div>
+
+            <div class="p-6 overflow-y-auto space-y-4 text-sm">
+                <div class="bg-sky-50 border border-sky-200 rounded-xl p-3.5 text-xs text-sky-900 leading-relaxed">
+                    <strong>Tip para Google Drive:</strong> Sube tus PDFs y tu foto a Drive, haz clic en <em>Compartir → Cualquier persona con el enlace (Lector)</em>, copia el enlace y pégalo abajo. El portafolio lo adaptará automáticamente para vista previa integrada.
+                </div>
+
+                <div>
+                    <label class="block font-bold text-slate-700 text-xs mb-1">Foto de Perfil (nombre de archivo local o enlace de imagen/Drive)</label>
+                    <input id="input-url-photo" type="text" placeholder="perfil.jpg o https://drive.google.com/file/d/.../view" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-sky-500 focus:border-sky-500 outline-none text-xs">
+                </div>
+
+                <div>
+                    <label class="block font-bold text-slate-700 text-xs mb-1">1. Enlace a Perfil Docente (PDF)</label>
+                    <input id="input-url-perfil" type="url" placeholder="https://drive.google.com/file/d/.../view" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-sky-500 focus:border-sky-500 outline-none text-xs">
+                </div>
+
+                <div>
+                    <label class="block font-bold text-slate-700 text-xs mb-1">2. Enlace a Flipped Learning (PDF)</label>
+                    <input id="input-url-flipped" type="url" placeholder="https://drive.google.com/file/d/.../view" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-sky-500 focus:border-sky-500 outline-none text-xs">
+                </div>
+
+                <div>
+                    <label class="block font-bold text-slate-700 text-xs mb-1">3. Enlace a Metodología ABC (PDF)</label>
+                    <input id="input-url-abc" type="url" placeholder="https://drive.google.com/file/d/.../view" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-sky-500 focus:border-sky-500 outline-none text-xs">
+                </div>
+
+                <div>
+                    <label class="block font-bold text-slate-700 text-xs mb-1">4. Enlace a Proyecto Final (PDF)</label>
+                    <input id="input-url-link" type="url" placeholder="https://drive.google.com/file/d/.../view" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-sky-500 focus:border-sky-500 outline-none text-xs">
+                </div>
+
+                <div id="config-feedback" class="text-xs font-semibold text-emerald-700 bg-emerald-50 border border-emerald-200 rounded-xl p-3">¡Cambios guardados correctamente! La foto y los enlaces de tus PDFs ya están actualizados.</div>
+            </div>
+
+            <div class="px-6 py-4 bg-slate-50 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3">
+                <button onclick="exportConfiguredHtml()" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-navy-950 font-bold text-xs transition-colors shadow-sm">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+                    Descargar index.html listo para Netlify
+                </button>
+                <div class="flex items-center gap-2">
+                    <button onclick="savePdfLinks()" class="px-5 py-2.5 rounded-xl bg-navy-900 hover:bg-sky-600 text-white font-bold text-xs transition-colors">
+                        Guardar Cambios
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         JAVASCRIPT VANILLA PARA INTERACTIVIDAD Y GESTIÓN DE DOCUMENTOS
+         ===================================================================== -->
+    <script id="portfolio-script">
+        // Estado inicial de la foto y los 4 documentos PDF (puedes pegar tus URLs reales aquí o mediante el botón "Configurar PDFs")
+        const DEFAULT_PDF_LINKS = {
+          "photo": "https://drive.google.com/file/d/1opo6AGCL4CgGhosrNPIY0fzXKIQXfTjw/view?usp=sharing",
+          "perfil": "https://drive.google.com/file/d/1zZx7a9bEkUoHYAI_ss9UGeG90mbE29N3/view?usp=sharing",
+          "flipped": "https://drive.google.com/file/d/1ak0ZB0M_2h1fjXNXMCYXBEAQCls4Ma70/view?usp=sharing",
+          "abc": "https://drive.google.com/file/d/1Iimsel4uhmCseUTr3QlWxls5ehV5jtHQ/view?usp=sharing",
+          "link": "https://drive.google.com/file/d/1_H2X5d39c_bdi74z5ZxXwiNCaKn5ile2/view?usp=sharing"
+};
+
+        // Metadatos descriptivos reales extraídos de cada uno de los 4 PDFs entregados
+        const PDF_METADATA = {
+            perfil: {
+                title: "Perfil Docente — Fernando Arpe Sanchez (PDF)",
+                subtitle: "UNMSM · Código: 14130065 · Reporte de Originalidad Turnitin: 0%",
+                summary: "Análisis crítico sobre la evolución de la educación superior y los modelos de perfil docente: Tradicional, por Competencias y Crítico-Reflexivo, destacando el rol humanista, ético y transformador inspirado en Paulo Freire.",
+                highlights: [
+                    "Modelos analizados: Modelo Tradicional (control y base teórica), Modelo por Competencias (habilidades prácticas y demandas actuales) y Modelo Crítico-Reflexivo (diálogo, empatía y pensamiento autónomo).",
+                    "Propuesta de Paulo Freire: Superar la 'educación bancaria' mediante una construcción colectiva y compromiso moral con la sociedad.",
+                    "Conclusión integradora: Combinar lo mejor de los tres enfoques para formar profesionales éticos, solidarios y capaces de pensar por sí mismos."
+                ]
+            },
+            flipped: {
+                title: "Flipped Learning: Leyes de Newton — Fernando Arpe (PDF)",
+                subtitle: "Secuencia de Clase Invertida · Antes, Durante y Después de Clases",
+                summary: "Diseño de sesión bajo Flipped Learning centrado en las Tres Leyes de Newton (Inercia, Dinámica F = m·a y Acción-Reacción F_AB = -F_BA), articulando estudio previo, resolución de problemas en clase y evaluación activa.",
+                highlights: [
+                    "Antes de clases: Revisión de conceptos de las 3 leyes de Newton, mapas conceptuales y video explicativo (https://www.youtube.com/watch?v=u-sqXd8Z6IE).",
+                    "Durante las clases: Resolución de problemas prácticos (individuales y grupales), incluyendo sistemas con poleas, equilibrio vertical y bloques acoplados.",
+                    "Después de clases: Refuerzo en casa, formulario conceptual con incentivo de +2 puntos en evaluación y exposición de un ejercicio planteado por el estudiante."
+                ]
+            },
+            abc: {
+                title: "Metodología ABC: Grúas Portuarias STS — Fernando Arpe (PDF)",
+                subtitle: "UNMSM · Facultad de Ciencias Físicas · 25 de septiembre de 2026",
+                summary: "Caso práctico de Aprendizaje Basado en Casos (ABC) sobre el estudio mecánico del izaje y transferencia de contenedores en grúas portuarias STS: cinemática y dinámica, cables y poleas, oscilación (sway), fatiga mecánica y mantenimiento preventivo.",
+                highlights: [
+                    "Material audiovisual y caso: Videos técnicos (https://www.youtube.com/watch?v=ZU40kIBIIb4 y https://www.youtube.com/watch?v=IXyDMwkxMF4) y caso 'El manejo de contenedores en el puerto'.",
+                    "Evaluación diagnóstica/conceptual: Cuestionario de 6 preguntas sobre penduleo (sway), ventaja mecánica de poleas, spreader/twistlock, tracción en cables, centro de masa descentrado y mantenimiento.",
+                    "Trabajo grupal (4 integrantes): Análisis de fuerzas en el sistema de izaje, oscilación y fatiga mecánica, relación entre ventaja mecánica y torque del motor, y prevención de fallas."
+                ]
+            },
+            link: {
+                title: "Proyecto Final: Guía de Orientación Investigativa (PDF)",
+                subtitle: "UNMSM · Facultad de Ciencias Físicas · Acceso con correo institucional",
+                summary: "Documento de Proyecto Final del curso que presenta la Guía de Orientación Investigativa para estudiantes de pregrado, posgrado y egresados de la Facultad de Ciencias Físicas de la UNMSM, accesible mediante https://metodologia-1-balu.onrender.com.",
+                highlights: [
+                    "Enlace del proyecto: https://metodologia-1-balu.onrender.com (acceso exclusivo con correo institucional).",
+                    "Objetivo: Orientar y fortalecer el inicio, desarrollo y construcción colectiva de proyectos científicos en las líneas de investigación de Física.",
+                    "Integrantes: Willy John Monteza Toro, Anderson Zorrilla Ugaz, Angelo Álvarez Espinoza, Fernando Arpe Sanchez y Alex Onofre Aguilar."
+                ]
+            }
+        };
+
+        // Cargar enlaces desde localStorage si existen, o usar los predeterminados
+        let pdfLinks = { ...DEFAULT_PDF_LINKS };
+        try {
+            const saved = localStorage.getItem('fer_arpe_pdf_links');
+            if (saved) {
+                pdfLinks = { ...pdfLinks, ...JSON.parse(saved) };
+            }
+        } catch (e) {
+            console.warn("No se pudo acceder a localStorage:", e);
+        }
+
+        // Convierte enlaces de Google Drive "/view" a formato de imagen directa o vista previa
+        function formatDriveImageUrl(url) {
+            if (!url) return "perfil.jpg";
+            const trimmed = url.trim();
+            const driveMatch = trimmed.match(/\/file\/d\/([a-zA-Z0-9_-]+)/);
+            if (driveMatch && driveMatch[1]) {
+                return `https://drive.google.com/thumbnail?id=${driveMatch[1]}&sz=w800`;
+            }
+            return trimmed;
+        }
+
+        // Actualiza la foto de perfil en la sección docente
+        function updateProfilePhoto() {
+            const imgEl = document.getElementById('docente-profile-img');
+            if (!imgEl) return;
+            const photoSrc = formatDriveImageUrl(pdfLinks.photo || "perfil.jpg");
+            imgEl.src = photoSrc;
+        }
+
+        // Actualiza las insignias visuales de estado de los PDFs
+        function updatePdfBadges() {
+            ['perfil', 'flipped', 'abc', 'link'].forEach(key => {
+                const badge = document.getElementById(`badge-${key}`);
+                if (!badge) return;
+                if (pdfLinks[key] && pdfLinks[key].trim() !== "") {
+                    badge.textContent = "PDF Enlazado ✓";
+                    badge.className = "text-[11px] font-bold px-2 py-0.5 rounded-md bg-emerald-500/20 text-emerald-300 border border-emerald-500/30";
+                } else {
+                    const num = { perfil: '01', flipped: '02', abc: '03', link: '04' }[key];
+                    badge.textContent = `Documento ${num}`;
+                    badge.className = "text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-700 text-slate-300";
+                }
+            });
+        }
+
+        // Convierte enlaces de Google Drive "/view" a "/preview" para embeber en iframe
+        function formatEmbedUrl(url) {
+            if (!url) return "";
+            const trimmed = url.trim();
+            const driveMatch = trimmed.match(/\/file\/d\/([a-zA-Z0-9_-]+)/);
+            if (driveMatch && driveMatch[1]) {
+                return `https://drive.google.com/file/d/${driveMatch[1]}/preview`;
+            }
+            return trimmed;
+        }
+
+        // Abrir modal de vista previa de PDF
+        function openPdfModal(key) {
+            const modal = document.getElementById('pdf-modal');
+            const titleEl = document.getElementById('modal-pdf-title');
+            const bodyEl = document.getElementById('modal-pdf-body');
+            const extBtn = document.getElementById('modal-pdf-external');
+
+            const meta = PDF_METADATA[key];
+            const rawUrl = (pdfLinks[key] || "").trim();
+
+            titleEl.textContent = meta.title;
+
+            if (rawUrl) {
+                const embedUrl = formatEmbedUrl(rawUrl);
+                extBtn.href = rawUrl;
+                extBtn.classList.remove('hidden');
+
+                bodyEl.innerHTML = `
+                    <div class="w-full h-[62vh] rounded-xl overflow-hidden border border-slate-300 bg-slate-100">
+                        <iframe src="${embedUrl}" class="w-full h-full" frameborder="0" allow="autoplay"></iframe>
+                    </div>
+                `;
+            } else {
+                extBtn.classList.add('hidden');
+                const itemsHtml = meta.highlights.map(item => `
+                    <li class="flex items-start gap-2.5 text-sm text-slate-700">
+                        <svg class="w-5 h-5 text-sky-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        <span>${item}</span>
+                    </li>
+                `).join('');
+
+                bodyEl.innerHTML = `
+                    <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 space-y-4">
+                        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 pb-3">
+                            <span class="text-xs font-bold uppercase tracking-wider text-sky-700">${meta.subtitle}</span>
+                            <span class="text-xs font-medium px-2.5 py-1 rounded-full bg-amber-100 text-amber-800">Ficha Resumen del Entregable</span>
+                        </div>
+                        <p class="text-slate-700 text-sm sm:text-base leading-relaxed">${meta.summary}</p>
+                        <div class="pt-2">
+                            <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">Contenido Principal del Documento:</h4>
+                            <ul class="space-y-2">${itemsHtml}</ul>
+                        </div>
+                        <div class="mt-4 p-4 rounded-xl bg-amber-50 border border-amber-200 text-xs text-amber-900 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                            <span><strong>Nota para Fernando:</strong> Aún no has vinculado el enlace de este PDF. Haz clic en el botón para pegar tu enlace de Google Drive.</span>
+                            <button onclick="closePdfModal(); openConfigModal();" class="shrink-0 px-3.5 py-2 rounded-lg bg-amber-500 hover:bg-amber-400 text-navy-950 font-bold transition-colors">
+                                Vincular PDF ahora
+                            </button>
+                        </div>
+                    </div>
+                `;
+            }
+
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closePdfModal() {
+            const modal = document.getElementById('pdf-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        // Abrir y cerrar modal de configuración
+        function openConfigModal() {
+            document.getElementById('input-url-photo').value = pdfLinks.photo || "perfil.jpg";
+            document.getElementById('input-url-perfil').value = pdfLinks.perfil || "";
+            document.getElementById('input-url-flipped').value = pdfLinks.flipped || "";
+            document.getElementById('input-url-abc').value = pdfLinks.abc || "";
+            document.getElementById('input-url-link').value = pdfLinks.link || "";
+            document.getElementById('config-feedback').classList.add('hidden');
+
+            const modal = document.getElementById('config-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeConfigModal() {
+            const modal = document.getElementById('config-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function savePdfLinks() {
+            pdfLinks.photo = document.getElementById('input-url-photo').value.trim() || "perfil.jpg";
+            pdfLinks.perfil = document.getElementById('input-url-perfil').value.trim();
+            pdfLinks.flipped = document.getElementById('input-url-flipped').value.trim();
+            pdfLinks.abc = document.getElementById('input-url-abc').value.trim();
+            pdfLinks.link = document.getElementById('input-url-link').value.trim();
+
+            try {
+                localStorage.setItem('fer_arpe_pdf_links', JSON.stringify(pdfLinks));
+            } catch (e) {
+                console.warn(e);
+            }
+
+            updateProfilePhoto();
+            updatePdfBadges();
+
+            const fb = document.getElementById('config-feedback');
+            fb.textContent = "¡Cambios guardados correctamente! La foto y los enlaces de tus PDFs ya están actualizados.";
+            fb.classList.remove('hidden');
+        }
+
+        // Exportar el archivo HTML completo con los enlaces ya incrustados
+        function exportConfiguredHtml() {
+            savePdfLinks();
+            let htmlContent = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
+            const replacement = `const DEFAULT_PDF_LINKS = ${JSON.stringify(pdfLinks, null, 12)};`;
+            htmlContent = htmlContent.replace(/const DEFAULT_PDF_LINKS = \{[\s\S]*?\};/, replacement);
+
+            const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'index.html';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+        }
+
+        // Filtro de Metodologías Activas (Pestañas)
+        function selectMethodology(method) {
+            const tabs = document.querySelectorAll('.method-tab');
+            tabs.forEach(tab => {
+                tab.classList.remove('bg-navy-900', 'text-white', 'shadow-sm');
+                tab.classList.add('bg-slate-100', 'text-slate-700');
+            });
+
+            const activeTab = document.getElementById(`tab-${method}`);
+            if (activeTab) {
+                activeTab.classList.remove('bg-slate-100', 'text-slate-700');
+                activeTab.classList.add('bg-navy-900', 'text-white', 'shadow-sm');
+            }
+
+            const grid = document.getElementById('methodologies-grid');
+            const cards = document.querySelectorAll('.method-card');
+
+            if (method === 'all') {
+                grid.className = "grid grid-cols-1 lg:grid-cols-3 gap-8";
+                cards.forEach(card => {
+                    card.classList.remove('hidden', 'lg:col-span-3', 'max-w-3xl', 'mx-auto');
+                });
+            } else {
+                grid.className = "grid grid-cols-1 gap-8";
+                cards.forEach(card => {
+                    if (card.dataset.method === method) {
+                        card.classList.remove('hidden');
+                        card.classList.add('max-w-3xl', 'mx-auto', 'w-full', 'fade-in');
+                    } else {
+                        card.classList.add('hidden');
+                    }
+                });
+            }
+        }
+
+        // Filtro de Recursos Educativos por categoría
+        function filterResources(category) {
+            const buttons = document.querySelectorAll('.res-filter-btn');
+            buttons.forEach(btn => {
+                btn.classList.remove('bg-navy-900', 'text-white');
+                btn.classList.add('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+            });
+            event.currentTarget.classList.remove('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+            event.currentTarget.classList.add('bg-navy-900', 'text-white');
+
+            const items = document.querySelectorAll('.resource-item');
+            items.forEach(item => {
+                if (category === 'todos' || item.dataset.category === category) {
+                    item.classList.remove('hidden');
+                    item.classList.add('fade-in');
+                } else {
+                    item.classList.add('hidden');
+                }
+            });
+        }
+
+        // Menú móvil toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        document.querySelectorAll('.mobile-nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Resaltado activo en barra de navegación al hacer scroll
+        const sections = document.querySelectorAll('section[id]');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 110;
+                if (window.scrollY >= sectionTop) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // Cerrar modales con tecla Escape
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closePdfModal();
+                closeConfigModal();
+            }
+        });
+
+        // Inicialización al cargar
+        window.addEventListener('DOMContentLoaded', () => {
+            updateProfilePhoto();
+            updatePdfBadges();
+        });
+    </script>
+
+</body></html>
